@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0001-two-sum) |
+| [0485-max-consecutive-ones](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0485-max-consecutive-ones) |
 ## Hash Table
 |  |
 | ------- |
