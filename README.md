@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0001-two-sum) |
+| [0075-sort-colors](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0485-max-consecutive-ones) |
 ## Hash Table
@@ -22,5 +23,18 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0283-move-zeroes) |
+## Sorting
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
