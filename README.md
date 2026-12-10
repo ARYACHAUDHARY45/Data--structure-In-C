@@ -8,6 +8,7 @@
 | [0075-sort-colors](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0485-max-consecutive-ones) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
 | ------- |
@@ -26,6 +27,7 @@
 | ------- |
 | [0075-sort-colors](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0283-move-zeroes) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Sorting
 |  |
 | ------- |
@@ -38,4 +40,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0075-sort-colors) |
+## Simulation
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/2149-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
