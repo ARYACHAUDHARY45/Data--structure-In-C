@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0001-two-sum) |
 | [0075-sort-colors](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0485-max-consecutive-ones) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -13,6 +14,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0169-majority-element) |
 ## Math
 |  |
 | ------- |
@@ -32,6 +34,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0169-majority-element) |
 ## Quicksort
 |  |
 | ------- |
@@ -44,4 +47,16 @@
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/2149-rearrange-array-elements-by-sign) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
