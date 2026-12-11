@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0001-two-sum) |
 | [0075-sort-colors](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0485-max-consecutive-ones) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -20,6 +21,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0009-palindrome-number) |
+| [0189-rotate-array](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0189-rotate-array) |
 ## Database
 |  |
 | ------- |
@@ -28,6 +30,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0075-sort-colors) |
+| [0189-rotate-array](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/0283-move-zeroes) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ARYACHAUDHARY45/Data--structure-In-C/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Sorting
